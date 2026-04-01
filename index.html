@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Z7 Store | متجر الألعاب</title>
+    <meta name="description" content="Z7 Store - بيع وشراء حسابات الألعاب وشحنها">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- لودر -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <span class="loader-logo">Z7</span>
+            <div class="loader-dots">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- خلفية -->
+    <canvas id="bgCanvas"></canvas>
+
+    <!-- الهيدر -->
+    <header class="header" id="header">
+        <div class="container header-wrap">
+            <a href="#" class="brand">
+                <span class="brand-z">Z</span><span class="brand-7">7</span>
+                <span class="brand-name">STORE</span>
+            </a>
+
+            <nav class="nav" id="nav">
+                <a href="#home" class="nav-link active" data-section="home">الرئيسية</a>
+                <a href="#services" class="nav-link" data-section="services">الخدمات</a>
+                <a href="#accounts" class="nav-link" data-section="accounts">الحسابات</a>
+                <a href="#topup" class="nav-link" data-section="topup">الشحن</a>
+                <a href="#app" class="nav-link" data-section="app">التطبيق</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="btn-ghost" id="btnLogin">تسجيل دخول</button>
+                <button class="btn-fill" id="btnSignup">حساب جديد</button>
+            </div>
+
+            <button class="menu-btn" id="menuBtn" aria-label="القائمة">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- الموبايل ميني -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav">
+            <a href="#home">الرئيسية</a>
+            <a href="#services">الخدمات</a>
+            <a href="#accounts">الحسابات</a>
+            <a href="#topup">الشحن</a>
+            <a href="#app">التطبيق</a>
+            <div class="mobile-nav-btns">
+                <button class="btn-ghost">تسجيل دخول</button>
+                <button class="btn-fill">حساب جديد</button>
+            </div>
+        </nav>
+    </div>
+
+    <!-- القسم الرئيسي -->
+    <main>
+
+        <!-- هيرو -->
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-text">
+                        <div class="chip">
+                            <span class="chip-dot"></span>
+                            متاح الآن — عروض محدودة
+                        </div>
+                        <h1>بيع وشراء<br><span class="highlight">حسابات الألعاب</span><br>وشحنها فوري</h1>
+                        <p class="hero-desc">أسرع منصة عربية لبيع وشراء حسابات الألعاب مع شحن فوري ومضمون. آلاف العملاء يثقون بنا يومياً.</p>
+                        <div class="hero-cta">
+                            <a href="#accounts" class="btn-main">
+                                تصفح الحسابات
+                                <i class="fas fa-arrow-left"></i>
+                            </a>
+                            <a href="#topup" class="btn-outline">
+                                <i class="fas fa-coins"></i>
+                                شحن الألعاب
+                            </a>
+                        </div>
+                        <div class="hero-trust">
+                            <div class="trust-avatars">
+                                <span style="background:#0077b6;">أ</span>
+                                <span style="background:#00b4d8;">خ</span>
+                                <span style="background:#0096c7;">م</span>
+                                <span style="background:#023e8a;">ن</span>
+                            </div>
+                            <div class="trust-info">
+                                <strong>+5,200</strong> عميل يثق بنا
+                                <div class="trust-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span>4.8</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="hero-card card-1">
+                            <div class="hc-icon"><i class="fas fa-gamepad"></i></div>
+                            <div class="hc-info">
+                                <strong>Fortnite</strong>
+                                <span>+150 سكن — $49</span>
+                            </div>
+                            <div class="hc-badge">متاح</div>
+                        </div>
+                        <div class="hero-card card-2">
+                            <div class="hc-icon" style="background:rgba(255,170,0,0.15);color:#ffaa00;"><i class="fas fa-crosshairs"></i></div>
+                            <div class="hc-info">
+                                <strong>PUBG Mobile</strong>
+                                <span>مستوى 70+ — $35</span>
+                            </div>
+                            <div class="hc-badge sale">خصم</div>
+                        </div>
+                        <div class="hero-card card-3">
+                            <div class="hc-icon" style="background:rgba(255,60,60,0.15);color:#ff4444;"><i class="fas fa-fire"></i></div>
+                            <div class="hc-info">
+                                <strong>Free Fire</strong>
+                                <span>V-Badge — $19</span>
+                            </div>
+                            <div class="hc-badge hot">🔥 حار</div>
+                        </div>
+                        <div class="hero-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- الأرقام -->
+        <section class="stats-bar">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <span class="stat-num" data-target="10000">0</span>
+                        <span class="stat-plus">+</span>
+                        <span class="stat-txt">حساب تم بيعه</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-box">
+                        <span class="stat-num" data-target="50">0</span>
+                        <span class="stat-plus">+</span>
+                        <span class="stat-txt">لعبة مدعومة</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-box">
+                        <span class="stat-num" data-target="5200">0</span>
+                        <span class="stat-plus">+</span>
+                        <span class="stat-txt">عميل سعيد</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-box">
+                        <span class="stat-num-static">24/7</span>
+                        <span class="stat-txt">دعم فني</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- الخدمات -->
+        <section class="section" id="services">
+            <div class="container">
+                <div class="sec-head">
+                    <span class="sec-tag">خدماتنا</span>
+                    <h2>كل اللي تحتاجه في مكان واحد</h2>
+                    <p>من بيع وشراء الحسابات لشحن الألعاب وبطاقات الهدايا</p>
+                </div>
+                <div class="services-grid" id="servicesGrid">
+                    <!-- يتم تعبئتها من app.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- الحسابات -->
+        <section class="section section-dark" id="accounts">
+            <div class="container">
+                <div class="sec-head">
+                    <span class="sec-tag">الحسابات</span>
+                    <h2>أحدث الحسابات المعروضة</h2>
+                    <p>حسابات مضمونة بأسعار تنافسية — تسليم فوري</p>
+                </div>
+                <div class="filter-bar">
+                    <button class="filter-btn active" data-filter="all">الكل</button>
+                    <button class="filter-btn" data-filter="fortnite">Fortnite</button>
+                    <button class="filter-btn" data-filter="pubg">PUBG</button>
+                    <button class="filter-btn" data-filter="freefire">Free Fire</button>
+                    <button class="filter-btn" data-filter="valorant">Valorant</button>
+                    <button class="filter-btn" data-filter="roblox">Roblox</button>
+                </div>
+                <div class="accounts-grid" id="accountsGrid">
+                    <!-- يتم تعبئتها من app.js -->
+                </div>
+                <div class="section-footer">
+                    <a href="#" class="btn-outline">عرض الكل <i class="fas fa-arrow-left"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- شحن الألعاب -->
+        <section class="section" id="topup">
+            <div class="container">
+                <div class="sec-head">
+                    <span class="sec-tag">شحن فوري</span>
+                    <h2>اشحن لعبتك المفضلة</h2>
+                    <p>شحن مباشر خلال دقائق — أسعار أقل من السوق</p>
+                </div>
+                <div class="topup-grid" id="topupGrid">
+                    <!-- يتم تعبئتها من app.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- لماذا نحن -->
+        <section class="section section-dark" id="why">
+            <div class="container">
+                <div class="sec-head">
+                    <span class="sec-tag">ليش Z7؟</span>
+                    <h2>أسباب تخليك تختارنا</h2>
+                </div>
+                <div class="why-grid">
+                    <div class="why-card reveal">
+                        <div class="why-icon" style="background:rgba(0,255,136,0.1);color:#00ff88;">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>ضمان كامل</h3>
+                        <p>كل حساب مضمون مع سياسة استرداد واضحة. أمان معاملاتك أولويتنا.</p>
+                    </div>
+                    <div class="why-card reveal">
+                        <div class="why-icon" style="background:rgba(255,215,0,0.1);color:#ffd700;">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3>سرعة التسليم</h3>
+                        <p>تسليم فوري خلال دقائق. بدون انتظار طويل أو تعقيد.</p>
+                    </div>
+                    <div class="why-card reveal">
+                        <div class="why-icon" style="background:rgba(0,180,216,0.1);color:#00b4d8;">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3>دعم متواصل</h3>
+                        <p>فريق دعم فني متخصص جاهز يساعدك ٢٤ ساعة في اليوم.</p>
+                    </div>
+                    <div class="why-card reveal">
+                        <div class="why-icon" style="background:rgba(255,100,100,0.1);color:#ff6464;">
+                            <i class="fas fa-percent"></i>
+                        </div>
+                        <h3>أسعار منافسة</h3>
+                        <p>أسعارنا أقل من السوق مع عروض حصرية مستمرة لعملائنا.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- التطبيق -->
+        <section class="section app-section" id="app">
+            <div class="container">
+                <div class="app-wrap">
+                    <div class="app-info">
+                        <span class="sec-tag">حمّل التطبيق</span>
+                        <h2>Z7 Store على جوالك</h2>
+                        <p>حمّل التطبيق وتابع كل العروض والحسابات الجديدة مباشرة. تجربة أسرع وأسهل.</p>
+                        <ul class="app-features">
+                            <li><i class="fas fa-check"></i> إشعارات فورية بالعروض</li>
+                            <li><i class="fas fa-check"></i> شحن بضغطة زر</li>
+                            <li><i class="fas fa-check"></i> دردشة مباشرة مع الدعم</li>
+                            <li><i class="fas fa-check"></i> تتبع طلباتك لحظة بلحظة</li>
+                        </ul>
+                        <div class="app-buttons" id="appButtons">
+                            <!-- يتم تعبئتها من index.js -->
+                        </div>
+                    </div>
+                    <div class="app-mockup">
+                        <div class="phone">
+                            <div class="phone-notch"></div>
+                            <div class="phone-screen">
+                                <div class="phone-header-bar">
+                                    <span>Z7 Store</span>
+                                    <i class="fas fa-bell"></i>
+                                </div>
+                                <div class="phone-card-mini">
+                                    <span>🎮</span>
+                                    <div>
+                                        <strong>Fortnite Account</strong>
+                                        <small>150+ Skins</small>
+                                    </div>
+                                    <b style="color:#00d4ff;">$49</b>
+                                </div>
+                                <div class="phone-card-mini">
+                                    <span>🔫</span>
+                                    <div>
+                                        <strong>PUBG Account</strong>
+                                        <small>Level 70+</small>
+                                    </div>
+                                    <b style="color:#00d4ff;">$35</b>
+                                </div>
+                                <div class="phone-card-mini">
+                                    <span>⚡</span>
+                                    <div>
+                                        <strong>شحن سريع</strong>
+                                        <small>UC, جواهر, V-Bucks</small>
+                                    </div>
+                                    <b style="color:#00ff88;">فوري</b>
+                                </div>
+                                <div class="phone-bottom-bar">
+                                    <i class="fas fa-home"></i>
+                                    <i class="fas fa-search"></i>
+                                    <i class="fas fa-shopping-bag"></i>
+                                    <i class="fas fa-user"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- آراء العملاء -->
+        <section class="section" id="reviews">
+            <div class="container">
+                <div class="sec-head">
+                    <span class="sec-tag">آراء العملاء</span>
+                    <h2>كلام عملائنا عنّا</h2>
+                </div>
+                <div class="reviews-grid" id="reviewsGrid">
+                    <!-- يتم تعبئتها من app.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section section-dark cta-section">
+            <div class="container cta-wrap">
+                <h2>جاهز تبدأ؟</h2>
+                <p>سجّل الحين واحصل على خصم 10% على أول عملية شراء</p>
+                <div class="cta-btns">
+                    <a href="#" class="btn-main btn-lg">
+                        <i class="fas fa-rocket"></i>
+                        ابدأ الآن
+                    </a>
+                    <a href="#" class="btn-outline btn-lg" id="btnWhatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        تواصل واتساب
+                    </a>
+                </div>
+                <div class="cta-social">
+                    <a href="#" id="socialTelegram"><i class="fab fa-telegram-plane"></i></a>
+                    <a href="#" id="socialDiscord"><i class="fab fa-discord"></i></a>
+                    <a href="#" id="socialInstagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" id="socialTwitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" id="socialTiktok"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="brand">
+                        <span class="brand-z">Z</span><span class="brand-7">7</span>
+                        <span class="brand-name">STORE</span>
+                    </a>
+                    <p>منصة Z7 Store — وجهتك لبيع وشراء حسابات الألعاب وشحنها بأمان وسرعة.</p>
+                    <div class="footer-social" id="footerSocial">
+                        <!-- يتم تعبئتها من index.js -->
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>روابط</h4>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#services">الخدمات</a></li>
+                        <li><a href="#accounts">الحسابات</a></li>
+                        <li><a href="#topup">الشحن</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>الألعاب</h4>
+                    <ul>
+                        <li><a href="#">Fortnite</a></li>
+                        <li><a href="#">PUBG Mobile</a></li>
+                        <li><a href="#">Free Fire</a></li>
+                        <li><a href="#">Valorant</a></li>
+                        <li><a href="#">Roblox</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>المساعدة</h4>
+                    <ul>
+                        <li><a href="#">الأسئلة الشائعة</a></li>
+                        <li><a href="#">سياسة الاسترداد</a></li>
+                        <li><a href="#">الشروط والأحكام</a></li>
+                        <li><a href="#">تواصل معنا</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© <span id="currentYear"></span> <strong>Z7 Store</strong> — جميع الحقوق محفوظة لـ Z7</p>
+                <div class="footer-links">
+                    <a href="#">الخصوصية</a>
+                    <a href="#">الشروط</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- زر الصعود -->
+    <button class="to-top" id="toTop" aria-label="أعلى الصفحة">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- الملفات -->
+    <script src="index.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
